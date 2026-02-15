@@ -1,0 +1,7 @@
+.ProductCard {
+    border: 1px solid gainsboro;
+    width:400px;
+    margin: 20px;
+    padding: 20px;
+    float:left;
+}
